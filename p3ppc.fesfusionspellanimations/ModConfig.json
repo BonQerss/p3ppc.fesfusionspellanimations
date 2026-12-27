@@ -15,7 +15,12 @@
   "HasExports": false,
   "IsLibrary": false,
   "ReleaseMetadataFileName": "p3ppc.fesfusionspellanimations.ReleaseMetadata.json",
-  "PluginData": {},
+  "PluginData": {
+    "GameBanana": {
+      "ItemType": "Mod",
+      "ItemId": 744613
+    }
+  },
   "IsUniversalMod": false,
   "ModDependencies": [
     "reloaded.sharedlib.hooks",
@@ -30,7 +35,7 @@
   "SupportedAppId": [
     "p3p.exe"
   ],
-  "ProjectUrl": "",
+  "ProjectUrl": "https://gamebanana.com/mods/744613",
   "CreatorUrl": "",
   "IsSeparator": false
 }
